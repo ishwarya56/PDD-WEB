@@ -1,0 +1,18 @@
+{
+  "name": "medibridge-triage",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev:frontend": "npm --workspace frontend dev",
+    "build:frontend": "npm --workspace frontend build",
+    "start:frontend": "npm --workspace frontend start",
+    "dev:backend": "npm --workspace backend dev",
+    "build:backend": "npm --workspace backend build",
+    "lint:frontend": "npm --workspace frontend lint",
+    "lint:backend": "npm --workspace backend lint"
+  }
+}
